@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>MTOH 2026-12-18: an AI agent converts an Opportunity flow into a record-triggered flow on Opportunity Product.</description>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <label>Flow Creation Demo</label>
+    <navType>Standard</navType>
+    <tabs>standard-home</tabs>
+    <tabs>MTOH_Demo_Harness</tabs>
+    <tabs>standard-Opportunity</tabs>
+    <uiType>Lightning</uiType>
+</CustomApplication>

@@ -1,0 +1,66 @@
+<template>
+    <lightning-card title="Create test opportunities" icon-name="standard:opportunity">
+        <div class="slds-p-horizontal_medium">
+            <p class="slds-m-bottom_medium slds-text-color_weak">
+                Works like the integration: the Opportunity is created first, then its products are added in a
+                separate call. Stay on this tab until a pending run's products are added.
+            </p>
+            <div class="slds-grid slds-gutters slds-grid_vertical-align-end">
+                <div class="slds-col slds-size_1-of-3">
+                    <lightning-combobox
+                        label="Products arrive"
+                        value={delay}
+                        options={delayOptions}
+                        onchange={handleDelayChange}
+                    ></lightning-combobox>
+                </div>
+                <div class="slds-col">
+                    <lightning-button
+                        variant="brand"
+                        label="Create new opportunity with products"
+                        icon-name="utility:add"
+                        onclick={handleCreate}
+                    ></lightning-button>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="slds-m-top_medium slds-p-horizontal_medium slds-p-bottom_x-small slds-grid slds-grid_align-end">
+            <lightning-button-icon
+                icon-name="utility:refresh"
+                alternative-text="Refresh the list"
+                title="Refresh the list"
+                onclick={handleRefresh}
+                class="slds-m-right_x-small"
+            ></lightning-button-icon>
+            <lightning-button
+                label={deleteSelectedLabel}
+                icon-name="utility:delete"
+                disabled={nothingSelected}
+                onclick={handleDeleteSelected}
+                class="slds-m-right_x-small"
+            ></lightning-button>
+            <lightning-button
+                variant="destructive-text"
+                label="Delete all"
+                icon-name="utility:delete"
+                onclick={handleDeleteAll}
+            ></lightning-button>
+        </div>
+        <div>
+            <lightning-datatable
+                key-field="id"
+                data={runs}
+                columns={columns}
+                selected-rows={selectedIds}
+                onrowselection={handleRowSelection}
+                onrowaction={handleRowAction}
+                show-row-number-column
+            ></lightning-datatable>
+        </div>
+        <div slot="footer" class="slds-text-color_weak slds-text-body_small">
+            Refreshes every 5 seconds. "+Ns" is how long after the Opportunity was created. Scheduled flow is due 60 seconds after create (shown only while the Opportunity flow is active); Salesforce runs scheduled paths in batches, so it can land a minute or so later.
+        </div>
+    </lightning-card>
+</template>

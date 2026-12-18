@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <applicationVisibilities><application>Flow_Creation_Demo</application><visible>true</visible></applicationVisibilities>
+    <classAccesses><apexClass>MtohDemoHarnessController</apexClass><enabled>true</enabled></classAccesses>
+    <description>Sales Items and the Demo Harness for the MTOH AI flow demo.</description>
+    <fieldPermissions><editable>true</editable><field>Sales_Item__c.Account__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Sales_Item__c.Close_Date__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Sales_Item__c.Item_Name__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Sales_Item__c.Opportunity_Product_Id__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Sales_Item__c.Opportunity__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Sales_Item__c.Quantity__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Sales_Item__c.Total_Price__c</field><readable>true</readable></fieldPermissions>
+    <fieldPermissions><editable>true</editable><field>Sales_Item__c.Unit_Price__c</field><readable>true</readable></fieldPermissions>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Sales Item Access</label>
+    <objectPermissions>
+        <allowCreate>true</allowCreate><allowDelete>true</allowDelete><allowEdit>true</allowEdit><allowRead>true</allowRead>
+        <modifyAllRecords>true</modifyAllRecords><object>Sales_Item__c</object><viewAllRecords>true</viewAllRecords>
+    </objectPermissions>
+    <tabSettings><tab>MTOH_Demo_Harness</tab><visibility>Visible</visibility></tabSettings>
+    <tabSettings><tab>Sales_Item__c</tab><visibility>Visible</visibility></tabSettings>
+</PermissionSet>
