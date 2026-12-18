@@ -36,7 +36,7 @@ it to make that conversion.
 | **Late products** | Never copied | Copied as soon as they arrive |
 | **Status in this repo** | Inactive | Active |
 
-The agent built the new flow, deployed it, and deactivated the old one, on the first try.
+The agent built the new flow, deployed it, and deactivated the old one.
 
 ## The Demo Org
 
